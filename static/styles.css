@@ -1,0 +1,5 @@
+/* Estilos mínimos para separar elementos */
+.card-img-top {
+  object-fit: cover;
+  height: 200px;
+}
